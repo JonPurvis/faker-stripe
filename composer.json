@@ -22,7 +22,7 @@
         "pestphp/pest-plugin-faker": "^v4.0",
         "pestphp/pest-plugin-type-coverage": "^4.0",
         "phpstan/phpstan": "^2.2",
-        "rector/rector": "^2.5",
+        "rector/rector": "^2.9.5",
         "symfony/var-dumper": "^7.0 || ^8.0"
     },
     "autoload": {
